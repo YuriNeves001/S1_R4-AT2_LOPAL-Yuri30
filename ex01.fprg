@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ex01"/>
+        <attribute name="authors" value="I1HN"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-15 08:09:53 "/>
+        <attribute name="created" value="STFITjtFQ0U0MzZTRU5BSTMwOzIwMjYtMDQtMTU7IjA3OjQ2OjM2ICI7MjMwMg=="/>
+        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTMwOzIwMjYtMDQtMTU7IjA4OjA5OjUzICI7MTsyNDA5"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="valorUm" type="Integer" array="False" size=""/>
+            <output expression="&quot;Insira um n&#250;mero inteiro qualquer:&quot;" newline="True"/>
+            <input variable="valorUm"/>
+            <if expression="valorUm % 2 = 0">
+                <then>
+                    <output expression="&quot;O n&#250;mero &quot;&amp;valorUm&amp;&quot; &#233; par.&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;O n&#250;mero &quot;&amp;valorUm&amp;&quot; &#233; &#237;mpar.&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
