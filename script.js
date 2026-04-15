@@ -1,11 +1,7 @@
-let valorUm = Number(prompt("Insira o valor da sua compra:"));
+let altura = Number(prompt("Insira a sua altura em metros:"));
 
-if (isNaN(valorUm)) {
+if (isNaN(altura)) {
     alert("Valor inválido!");
-} else {
-    if (valorUm >= 150) {
-        alert(`Você recebeu um desconto de ${valorUm * (2/100).toFixed(2)} o valor da sua compra é de R$${valorUm - valorUm * (2/100).toFixed(2)}`);
-    } else {
-        alert(`Você ganhou um cashback R$${valorUm * (2/100).toFixed(2)}`);
-    }
-}
+} else if(altura >= 1.40) {
+    alert("Você pode entrar no brinquedo");
+} else{alert("A sua altura é insuficiente!");}
